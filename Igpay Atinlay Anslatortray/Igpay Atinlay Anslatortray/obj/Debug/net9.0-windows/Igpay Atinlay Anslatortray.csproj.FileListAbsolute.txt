@@ -1,0 +1,16 @@
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\bin\Debug\net9.0-windows\Igpay Atinlay Anslatortray.exe
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\bin\Debug\net9.0-windows\Igpay Atinlay Anslatortray.deps.json
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\bin\Debug\net9.0-windows\Igpay Atinlay Anslatortray.runtimeconfig.json
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\bin\Debug\net9.0-windows\Igpay Atinlay Anslatortray.dll
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\bin\Debug\net9.0-windows\Igpay Atinlay Anslatortray.pdb
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\obj\Debug\net9.0-windows\Igpay_Atinlay_Anslatortray.frmPigLatinTranslator.resources
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\obj\Debug\net9.0-windows\Igpay Atinlay Anslatortray.csproj.GenerateResource.cache
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\obj\Debug\net9.0-windows\Igpay Atinlay Anslatortray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\obj\Debug\net9.0-windows\Igpay Atinlay Anslatortray.AssemblyInfoInputs.cache
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\obj\Debug\net9.0-windows\Igpay Atinlay Anslatortray.AssemblyInfo.cs
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\obj\Debug\net9.0-windows\Igpay Atinlay Anslatortray.csproj.CoreCompileInputs.cache
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\obj\Debug\net9.0-windows\Igpay Atinlay Anslatortray.dll
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\obj\Debug\net9.0-windows\refint\Igpay Atinlay Anslatortray.dll
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\obj\Debug\net9.0-windows\Igpay Atinlay Anslatortray.pdb
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\obj\Debug\net9.0-windows\Igpay Atinlay Anslatortray.genruntimeconfig.cache
+C:\Users\cmbollinger1s\Desktop\C#\Work\Igpay Atinlay Anslatortray\Igpay Atinlay Anslatortray\obj\Debug\net9.0-windows\ref\Igpay Atinlay Anslatortray.dll
